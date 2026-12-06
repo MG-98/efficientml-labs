@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Models, datasets and caches (downloaded at runtime, never committed)
+*.pt
+*.pth
+*.bin
+*.safetensors
+data/
+hf_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
